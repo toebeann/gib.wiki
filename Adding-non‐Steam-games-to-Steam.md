@@ -1,12 +1,15 @@
-**This guide was written for macOS Sonoma. The instructions below should still work for other versions of macOS, but there may be some slight differences.**
-
-If you run into any unexpected issues while following this guide, please feel free to send a DM on discord to `toebean` (that's me) explaining the issue and I'll reply when I remember to check my message requests.
+> [!TIP]
+> If you run into any unexpected issues while following this guide, please feel free to send a DM on discord to `toebean` (that's me) explaining the issue and I'll reply when I remember to check my message requests.
 
 ***
 
 On macOS, the best way to run Unity games with BepInEx mods is to launch the game with Steam. Luckily, Steam provides a way to launch non-Steam games!
 
-**ℹ️** This guide uses Untitled Goose Game on Epic Games Launcher as an example, but the instructions should work for other games or other platforms - the most important thing is finding the location of your game's app on your Mac, and adding it to Steam.
+> [!NOTE]
+> This guide was written for macOS Sonoma. The instructions below should still work for other versions of macOS, but there may be some slight differences.
+
+> [!NOTE]
+> This guide uses Untitled Goose Game on Epic Games Launcher as an example, but the instructions should work for other games or other platforms.
 
 1. First, you'll want to open the folder where your game's app is located in Finder (e.g. `Untitled Goose Game.app`)
 
@@ -48,4 +51,5 @@ With the game added to Steam, you can now launch the game with Steam, and change
 
 ***
 
-If you ran into any unexpected issues while following this guide, please feel free to send a DM on discord to `toebean` explaining the issue and I'll reply when I remember to check my message requests.
+> [!TIP]
+> If you ran into any unexpected issues while following this guide, please feel free to send a DM on discord to `toebean` explaining the issue and I'll reply when I remember to check my message requests.
